@@ -1,0 +1,262 @@
+[
+    {
+      "url": "https://www.lekkerafghaans.nl/",
+      "crawl": {
+        "loadedUrl": "https://www.lekkerafghaans.nl/",
+        "loadedTime": "2026-04-10T23:22:25.161Z",
+        "referrerUrl": "https://www.lekkerafghaans.nl/",
+        "httpStatusCode": 200,
+        "depth": 0,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "title": "Afgaanse eten - Online eten bestellen? | www.lekkerafghaans.nl",
+        "description": "Afgaanse eten",
+        "author": null,
+        "keywords": null,
+        "languageCode": "nl",
+        "jsonLd": null,
+        "headers": {
+          "age": "0",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Fri, 10 Apr 2026 23:22:18 GMT",
+          "etag": "W/\"v84lo4xrud2qp1-df\"",
+          "netlify-vary": "cookie=__next_preview_data:presence|__prerender_bypass:presence, query",
+          "server": "Netlify",
+          "strict-transport-security": "max-age=31536000",
+          "vary": "Accept-Encoding",
+          "x-middleware-rewrite": "/nl/_sites/www.lekkerafghaans.nl",
+          "x-nextjs-cache": "REVALIDATED",
+          "x-nf-render-mode": "ssr",
+          "x-nf-request-id": "01KNWV841Z2J5AYBMYQZV0W4K6",
+          "x-powered-by": "Next.js",
+          "x-firefox-spdy": "h2"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Afgaanse eten - Online eten bestellen?\nSpaar punten\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\nDeze actie is nog NaN uur en NaN minuten geldig\nBekijk alle kortingen\nSlide 1 of 1\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN*\nRECENSIES\nGemiddelde beoordeling:\nop basis van 10 beoordelingen\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !! \nDe overburen uit Best - 30 augustus 2025\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende \nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\nLeenderweg 283 A\n5643AJ Eindhoven\n+31613271165\nSchrijf je in voor onze nieuwsbrief\nOndersteunde betaalmethode",
+      "markdown": "# Afgaanse eten - Online eten bestellen?\n\nSpaar punten\n\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\n\nDeze actie is nog NaN uur en NaN minuten geldig\n\nBekijk alle kortingen\n\nSlide 1 of 1\n\n![Slider](https://res.cloudinary.com/appsmen-benelux-b-v/image/upload/w_1280,h_800,b_rgb:d4d7d400,c_fill,f_jpg/order-website/franchise/slider/1634/3d6b1746.jpg)\n\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN\\*\n\nRECENSIES\n\nGemiddelde beoordeling:\n\nop basis van 10 beoordelingen\n\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !!\n\nDe overburen uit Best - 30 augustus 2025\n\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende\n\nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\n\nLeenderweg 283 A\n\n5643AJ Eindhoven\n\n+31613271165\n\nSchrijf je in voor onze nieuwsbrief\n\nOndersteunde betaalmethode",
+      "debug": {
+        "requestHandlerMode": "browser"
+      }
+    },
+    {
+      "url": "https://www.lekkerafghaans.nl/account/orders",
+      "crawl": {
+        "loadedUrl": "https://www.lekkerafghaans.nl/",
+        "loadedTime": "2026-04-10T23:22:35.529Z",
+        "referrerUrl": "https://www.lekkerafghaans.nl/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "title": "Afgaanse eten - Online eten bestellen? | www.lekkerafghaans.nl",
+        "description": "Afgaanse eten",
+        "author": null,
+        "keywords": null,
+        "languageCode": "nl",
+        "jsonLd": null,
+        "headers": {
+          "age": "2",
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Fri, 10 Apr 2026 23:22:33 GMT",
+          "etag": "W/\"i2gbv2jna9wxv-df\"",
+          "netlify-vary": "cookie=__next_preview_data:presence|__prerender_bypass:presence, query",
+          "server": "Netlify",
+          "strict-transport-security": "max-age=31536000",
+          "vary": "Accept-Encoding",
+          "x-middleware-rewrite": "/nl/_sites/www.lekkerafghaans.nl/404",
+          "x-nf-render-mode": "ssr",
+          "x-nf-request-id": "01KNWV8KAX57XXBWCEJ737N3ZQ",
+          "x-powered-by": "Next.js",
+          "x-firefox-spdy": "h2"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Afgaanse eten - Online eten bestellen?\nSpaar punten\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\nDeze actie is nog NaN uur en NaN minuten geldig\nBekijk alle kortingen\nSlide 1 of 1\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN*\nRECENSIES\nGemiddelde beoordeling:\nop basis van 10 beoordelingen\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !! \nDe overburen uit Best - 30 augustus 2025\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende \nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\nLeenderweg 283 A\n5643AJ Eindhoven\n+31613271165\nSchrijf je in voor onze nieuwsbrief\nOndersteunde betaalmethode",
+      "markdown": "# Afgaanse eten - Online eten bestellen?\n\nSpaar punten\n\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\n\nDeze actie is nog NaN uur en NaN minuten geldig\n\nBekijk alle kortingen\n\nSlide 1 of 1\n\n![Slider](https://res.cloudinary.com/appsmen-benelux-b-v/image/upload/w_1280,h_800,b_rgb:d4d7d400,c_fill,f_jpg/order-website/franchise/slider/1634/3d6b1746.jpg)\n\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN\\*\n\nRECENSIES\n\nGemiddelde beoordeling:\n\nop basis van 10 beoordelingen\n\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !!\n\nDe overburen uit Best - 30 augustus 2025\n\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende\n\nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\n\nLeenderweg 283 A\n\n5643AJ Eindhoven\n\n+31613271165\n\nSchrijf je in voor onze nieuwsbrief\n\nOndersteunde betaalmethode",
+      "debug": {
+        "requestHandlerMode": "browser"
+      }
+    },
+    {
+      "url": "https://www.lekkerafghaans.nl/account/savingsprogram",
+      "crawl": {
+        "loadedUrl": "https://www.lekkerafghaans.nl/404",
+        "loadedTime": "2026-04-10T23:22:39.344Z",
+        "referrerUrl": "https://www.lekkerafghaans.nl/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "title": "Afgaanse eten - Online eten bestellen? | www.lekkerafghaans.nl",
+        "description": "Afgaanse eten",
+        "author": null,
+        "keywords": null,
+        "languageCode": "nl",
+        "jsonLd": null,
+        "headers": {
+          "age": "1",
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Fri, 10 Apr 2026 23:22:38 GMT",
+          "etag": "W/\"i2gbv2jna9wxv-df\"",
+          "netlify-vary": "cookie=__next_preview_data:presence|__prerender_bypass:presence, query",
+          "server": "Netlify",
+          "strict-transport-security": "max-age=31536000",
+          "vary": "Accept-Encoding",
+          "x-middleware-rewrite": "/nl/_sites/www.lekkerafghaans.nl/404",
+          "x-nf-render-mode": "ssr",
+          "x-nf-request-id": "01KNWV8RG2Y0JMBW5TKTEJZ2XD",
+          "x-powered-by": "Next.js",
+          "x-firefox-spdy": "h2"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Afgaanse eten - Online eten bestellen?\nSpaar punten\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\nDeze actie is nog NaN uur en NaN minuten geldig\nBekijk alle kortingen\nSlide 1 of 1\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN*\nRECENSIES\nGemiddelde beoordeling:\nop basis van 10 beoordelingen\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !! \nDe overburen uit Best - 30 augustus 2025\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende \nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\nLeenderweg 283 A\n5643AJ Eindhoven\n+31613271165\nSchrijf je in voor onze nieuwsbrief\nOndersteunde betaalmethode",
+      "markdown": "# Afgaanse eten - Online eten bestellen?\n\nSpaar punten\n\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\n\nDeze actie is nog NaN uur en NaN minuten geldig\n\nBekijk alle kortingen\n\nSlide 1 of 1\n\n![Slider](https://res.cloudinary.com/appsmen-benelux-b-v/image/upload/w_1280,h_800,b_rgb:d4d7d400,c_fill,f_jpg/order-website/franchise/slider/1634/3d6b1746.jpg)\n\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN\\*\n\nRECENSIES\n\nGemiddelde beoordeling:\n\nop basis van 10 beoordelingen\n\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !!\n\nDe overburen uit Best - 30 augustus 2025\n\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende\n\nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\n\nLeenderweg 283 A\n\n5643AJ Eindhoven\n\n+31613271165\n\nSchrijf je in voor onze nieuwsbrief\n\nOndersteunde betaalmethode",
+      "debug": {
+        "requestHandlerMode": "browser"
+      }
+    },
+    {
+      "url": "https://www.lekkerafghaans.nl/account",
+      "crawl": {
+        "loadedUrl": "https://www.lekkerafghaans.nl/",
+        "loadedTime": "2026-04-10T23:22:45.916Z",
+        "referrerUrl": "https://www.lekkerafghaans.nl/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "title": "Afgaanse eten - Online eten bestellen? | www.lekkerafghaans.nl",
+        "description": "Afgaanse eten",
+        "author": null,
+        "keywords": null,
+        "languageCode": "nl",
+        "jsonLd": null,
+        "headers": {
+          "age": "0",
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Fri, 10 Apr 2026 23:22:38 GMT",
+          "etag": "W/\"i2gbv2jna9wxv-df\"",
+          "netlify-vary": "cookie=__next_preview_data:presence|__prerender_bypass:presence, query",
+          "server": "Netlify",
+          "strict-transport-security": "max-age=31536000",
+          "vary": "Accept-Encoding",
+          "x-middleware-rewrite": "/nl/_sites/www.lekkerafghaans.nl/404",
+          "x-nf-render-mode": "ssr",
+          "x-nf-request-id": "01KNWV8RYQACCY7JR5ZJJ0MMJC",
+          "x-powered-by": "Next.js",
+          "x-firefox-spdy": "h2"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Afgaanse eten - Online eten bestellen?\nSpaar punten\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\nDeze actie is nog NaN uur en NaN minuten geldig\nBekijk alle kortingen\nSlide 1 of 1\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN*\nRECENSIES\nGemiddelde beoordeling:\nop basis van 10 beoordelingen\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !! \nDe overburen uit Best - 30 augustus 2025\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende \nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\nLeenderweg 283 A\n5643AJ Eindhoven\n+31613271165\nSchrijf je in voor onze nieuwsbrief\nOndersteunde betaalmethode",
+      "markdown": "# Afgaanse eten - Online eten bestellen?\n\nSpaar punten\n\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\n\nDeze actie is nog NaN uur en NaN minuten geldig\n\nBekijk alle kortingen\n\nSlide 1 of 1\n\n![Slider](https://res.cloudinary.com/appsmen-benelux-b-v/image/upload/w_1280,h_800,b_rgb:d4d7d400,c_fill,f_jpg/order-website/franchise/slider/1634/3d6b1746.jpg)\n\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN\\*\n\nRECENSIES\n\nGemiddelde beoordeling:\n\nop basis van 10 beoordelingen\n\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !!\n\nDe overburen uit Best - 30 augustus 2025\n\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende\n\nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\n\nLeenderweg 283 A\n\n5643AJ Eindhoven\n\n+31613271165\n\nSchrijf je in voor onze nieuwsbrief\n\nOndersteunde betaalmethode",
+      "debug": {
+        "requestHandlerMode": "browser"
+      }
+    },
+    {
+      "url": "https://www.lekkerafghaans.nl/algemene-voorwaarden",
+      "crawl": {
+        "loadedUrl": "https://www.lekkerafghaans.nl/algemene-voorwaarden",
+        "loadedTime": "2026-04-10T23:22:54.918Z",
+        "referrerUrl": "https://www.lekkerafghaans.nl/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "title": "Afgaanse eten - Algemene voorwaarden | www.lekkerafghaans.nl",
+        "description": "Afgaanse eten",
+        "author": null,
+        "keywords": null,
+        "languageCode": "nl",
+        "jsonLd": null,
+        "headers": {
+          "age": "0",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Fri, 10 Apr 2026 23:22:52 GMT",
+          "etag": "W/\"fmeeit5340247p-df\"",
+          "netlify-vary": "cookie=__next_preview_data:presence|__prerender_bypass:presence, query",
+          "server": "Netlify",
+          "strict-transport-security": "max-age=31536000",
+          "vary": "Accept-Encoding",
+          "x-middleware-rewrite": "/nl/_sites/www.lekkerafghaans.nl/algemene-voorwaarden",
+          "x-nextjs-cache": "REVALIDATED",
+          "x-nf-render-mode": "ssr",
+          "x-nf-request-id": "01KNWV969FBN8BSV2EYRMYW5QV",
+          "x-powered-by": "Next.js",
+          "x-firefox-spdy": "h2"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Afgaanse eten - Algemene voorwaarden\nOvereenkomst\nDoor het plaatsen van een bestelling zowel op onze website als op de bestel app accepteert u het aanbod van ons Restaurant, welke in uw postcodegebied levert en gaat u een overeenkomst aan met Ons Restaurant. Ons Restaurant zal uw bestelling bij u afleveren. Eventuele vragen en/of opmerkingen dienen ingediend te worden via ons contact formulier. De contactgegevens van ons Restaurant vindt u terug in de bevestigingsmail welke u naar aanleiding van uw bestelling zult ontvangen. Betalingen die via de website worden gedaan worden gedaan aan Multisafepay B.V., welke op haar beurt zorg zal dragen voor het storten van de betaling naar de rekening van Ons Restaurant. Uw bestelling kan niet herroepen worden.\nIn het kader van deze overeenkomst worden er door ons Restaurant persoonsgegevens verwerkt. Dit wordt altijd gedaan conform de geldende wetgeving. Voor meer informatie omtrent de wijze waarop er omgegaan wordt met uw persoonsgegevens kunt <a href='/privacy-policy'>de privacy policy</a> raadplegen\nOns Restaurant zal uw persoonsgegevens nimmer zonder uw toestemming vervreemden aan derden.\nLevering\nVoor bezorging van een bestelling gelden bezorgkosten die worden aangegeven tijdens het bestellen. De prijzen die vermeld staan op de website en app zijn exclusief de kosten voor bezorging.\nBestellingen kunnen via internet geplaatst worden tot uiterlijk 15 minuten voor sluitingstijd. De openingstijden staan vermeld op onze website en app.\nOp promotionele acties kan een meerprijs worden berekend voor bodem, grootte en/of ingrediënten.\nAlhoewel ernaar gestreefd wordt uw bestelling binnen 45 minuten op het door u gewenste adres af te leveren, zijn er altijd omstandigheden, zoals weer en verkeer, die ertoe bijdragen dat deze indicatie niet gehaald kan worden.\nHet risico voor wat betreft de bestelling gaat over op u nadat de bestelling is geplaatst en betaald.\nVoor het geval dat de bestelling buiten de openingstijden plaats vindt, krijgt u uw geld teruggestort op uw rekeningnummer.\nAls de bestelling niet naar wens is (bijvoorbeeld omdat het eten bedorven is, of de bestelling niet klopt met hetgeen u had besteld) krijgt u een vergoeding (in overleg met Ons Restaurant). U neemt daartoe telefonisch contact op met Ons Restaurant.\nOns Restaurant is gerechtigd een bestelling te weigeren en te annuleren binnen een redelijke termijn, zonder daarvoor de reden te hoeven opgeven. Het reeds betaalde bedrag zal dan op uw rekening worden teruggestort.\nPromotionele acties\nEventuele promotionele acties dienen tijdens het bestelproces doorgegeven te worden. Indien dit niet het geval is kan Ons Restaurant achteraf niet gehouden worden te leveren conform deze promotionele acties.\nOns Restaurant is te allen tijde gerechtigd om promotionele acties te weigeren en in te trekken.\nBetaling\nVoorafgaande betaling is mogelijk op de wijze zoals dit aangeboden wordt op onze app en website. Indien de online betaalmethode niet beschikbaar is of u wilt uw bestelling bij voorkeur bij aflevering betalen dan kunt u uiteraard ook betalen aan de bezorger..\nRechten van intellectuele eigendom\nAlle rechten van intellectuele eigendom met betrekking tot de website, de app en de produkten van Ons Restaurant, inclusief verpakking en reclamemateriaal, berusten uitsluitend bij ons Restaurant en haar leveranciers. Onder rechten van intellectuele eigendom worden onder meer begrepen alle octrooirechten, merkrechten, handelsnaamrechten, databankrechten, modelrechten, domeinnamen en andere rechten van intellectuele eigendom (knowhow en handelsgeheimen inbegrepen) in Nederland of elders, die in verband staan met de (content van de) bestel app en website en of de geleverde producten, inclusief verpakking/reclamemateriaal, in het algemeen. Het is u niet toegestaan op de website en of producten, inclusief verpakking en reclamemateriaal aangebrachte merk- of herkenningstekens, en/of enige aanduidingen omtrent auteursrechten, handelsnamen of andere rechten van intellectuele eigendom, te wijzigen, te kopiëren, op andere wijze te (her)gebruiken of te verwijderen, noch de website of enige gedeelten daarvan te wijzigen of na te maken noch op enigerlei andere wijze schade te berokkenen aan of ongerechtvaardigd voordeel te trekken uit de reputatie van de rechten van intellectuele eigendom van Ons Restaurant en aan haar leveranciers.\nAansprakelijkheid\nDe totale aansprakelijkheid van Ons Restaurant wegens een toerekenbare tekortkoming in de nakoming van een overeenkomst of uit enige andere hoofde, is beperkt tot vergoeding van directe schade tot maximaal het bedrag van de voor die overeenkomst bedongen prijs.\nDe aansprakelijkheid van Ons Restaurant voor indirecte schade, gevolgschade, gederfde winst, gemiste besparingen en smartengeld is uitgesloten.\nDe bedoelde uitsluitingen en beperkingen komen te vervallen indien en voor zover de schade het gevolg is van opzet of bewuste roekeloosheid van de bedrijfsleiding van Ons Restaurant.\nKlachtenprocedure\nEventuele klachten over een bestelling of de aflevering daarvan dient u rechtstreeks via ons contact formulier of via het email-adres zoals aangegeven op onze website in te dienen. Wij zullen de klacht in behandeling nemen en contact met u opnemen en streven ernaar de ontvangen klacht zo spoedig mogelijk te behandelen en de bevindingen terug te koppelen.\nToepasselijk recht\nDoor het bezoeken van onze website of app accepteert u automatisch deze voorwaarden. Ook blijven ze van toepassing op eventuele latere bezoeken, tenzij de voorwaarden zijn gewijzigd.\nOns Restaurant kan te allen tijde de algemene voorwaarden wijzigen; het is daarom raadzaam bij een volgend bezoek of bestelling de voorwaarden opnieuw te raadplegen.\nDe overeenkomsten tussen Ons Restaurant en u worden beheerst door Nederlands recht.",
+      "markdown": "# Afgaanse eten - Algemene voorwaarden\n\n## Overeenkomst\n\nDoor het plaatsen van een bestelling zowel op onze website als op de bestel app accepteert u het aanbod van ons Restaurant, welke in uw postcodegebied levert en gaat u een overeenkomst aan met Ons Restaurant. Ons Restaurant zal uw bestelling bij u afleveren. Eventuele vragen en/of opmerkingen dienen ingediend te worden via ons contact formulier. De contactgegevens van ons Restaurant vindt u terug in de bevestigingsmail welke u naar aanleiding van uw bestelling zult ontvangen. Betalingen die via de website worden gedaan worden gedaan aan Multisafepay B.V., welke op haar beurt zorg zal dragen voor het storten van de betaling naar de rekening van Ons Restaurant. Uw bestelling kan niet herroepen worden.\n\nIn het kader van deze overeenkomst worden er door ons Restaurant persoonsgegevens verwerkt. Dit wordt altijd gedaan conform de geldende wetgeving. Voor meer informatie omtrent de wijze waarop er omgegaan wordt met uw persoonsgegevens kunt <a href='/privacy-policy'>de privacy policy</a> raadplegen\n\nOns Restaurant zal uw persoonsgegevens nimmer zonder uw toestemming vervreemden aan derden.\n\n## Levering\n\nVoor bezorging van een bestelling gelden bezorgkosten die worden aangegeven tijdens het bestellen. De prijzen die vermeld staan op de website en app zijn exclusief de kosten voor bezorging.\n\nBestellingen kunnen via internet geplaatst worden tot uiterlijk 15 minuten voor sluitingstijd. De openingstijden staan vermeld op onze website en app.\n\nOp promotionele acties kan een meerprijs worden berekend voor bodem, grootte en/of ingrediënten.\n\nAlhoewel ernaar gestreefd wordt uw bestelling binnen 45 minuten op het door u gewenste adres af te leveren, zijn er altijd omstandigheden, zoals weer en verkeer, die ertoe bijdragen dat deze indicatie niet gehaald kan worden.\n\nHet risico voor wat betreft de bestelling gaat over op u nadat de bestelling is geplaatst en betaald.\n\nVoor het geval dat de bestelling buiten de openingstijden plaats vindt, krijgt u uw geld teruggestort op uw rekeningnummer.\n\nAls de bestelling niet naar wens is (bijvoorbeeld omdat het eten bedorven is, of de bestelling niet klopt met hetgeen u had besteld) krijgt u een vergoeding (in overleg met Ons Restaurant). U neemt daartoe telefonisch contact op met Ons Restaurant.\n\nOns Restaurant is gerechtigd een bestelling te weigeren en te annuleren binnen een redelijke termijn, zonder daarvoor de reden te hoeven opgeven. Het reeds betaalde bedrag zal dan op uw rekening worden teruggestort.\n\n## Promotionele acties\n\nEventuele promotionele acties dienen tijdens het bestelproces doorgegeven te worden. Indien dit niet het geval is kan Ons Restaurant achteraf niet gehouden worden te leveren conform deze promotionele acties.\n\nOns Restaurant is te allen tijde gerechtigd om promotionele acties te weigeren en in te trekken.\n\n## Betaling\n\nVoorafgaande betaling is mogelijk op de wijze zoals dit aangeboden wordt op onze app en website. Indien de online betaalmethode niet beschikbaar is of u wilt uw bestelling bij voorkeur bij aflevering betalen dan kunt u uiteraard ook betalen aan de bezorger..\n\n## Rechten van intellectuele eigendom\n\nAlle rechten van intellectuele eigendom met betrekking tot de website, de app en de produkten van Ons Restaurant, inclusief verpakking en reclamemateriaal, berusten uitsluitend bij ons Restaurant en haar leveranciers. Onder rechten van intellectuele eigendom worden onder meer begrepen alle octrooirechten, merkrechten, handelsnaamrechten, databankrechten, modelrechten, domeinnamen en andere rechten van intellectuele eigendom (knowhow en handelsgeheimen inbegrepen) in Nederland of elders, die in verband staan met de (content van de) bestel app en website en of de geleverde producten, inclusief verpakking/reclamemateriaal, in het algemeen. Het is u niet toegestaan op de website en of producten, inclusief verpakking en reclamemateriaal aangebrachte merk- of herkenningstekens, en/of enige aanduidingen omtrent auteursrechten, handelsnamen of andere rechten van intellectuele eigendom, te wijzigen, te kopiëren, op andere wijze te (her)gebruiken of te verwijderen, noch de website of enige gedeelten daarvan te wijzigen of na te maken noch op enigerlei andere wijze schade te berokkenen aan of ongerechtvaardigd voordeel te trekken uit de reputatie van de rechten van intellectuele eigendom van Ons Restaurant en aan haar leveranciers.\n\n## Aansprakelijkheid\n\nDe totale aansprakelijkheid van Ons Restaurant wegens een toerekenbare tekortkoming in de nakoming van een overeenkomst of uit enige andere hoofde, is beperkt tot vergoeding van directe schade tot maximaal het bedrag van de voor die overeenkomst bedongen prijs.\n\nDe aansprakelijkheid van Ons Restaurant voor indirecte schade, gevolgschade, gederfde winst, gemiste besparingen en smartengeld is uitgesloten.\n\nDe bedoelde uitsluitingen en beperkingen komen te vervallen indien en voor zover de schade het gevolg is van opzet of bewuste roekeloosheid van de bedrijfsleiding van Ons Restaurant.\n\n## Klachtenprocedure\n\nEventuele klachten over een bestelling of de aflevering daarvan dient u rechtstreeks via ons contact formulier of via het email-adres zoals aangegeven op onze website in te dienen. Wij zullen de klacht in behandeling nemen en contact met u opnemen en streven ernaar de ontvangen klacht zo spoedig mogelijk te behandelen en de bevindingen terug te koppelen.\n\n## Toepasselijk recht\n\nDoor het bezoeken van onze website of app accepteert u automatisch deze voorwaarden. Ook blijven ze van toepassing op eventuele latere bezoeken, tenzij de voorwaarden zijn gewijzigd.\n\nOns Restaurant kan te allen tijde de algemene voorwaarden wijzigen; het is daarom raadzaam bij een volgend bezoek of bestelling de voorwaarden opnieuw te raadplegen.\n\nDe overeenkomsten tussen Ons Restaurant en u worden beheerst door Nederlands recht.",
+      "debug": {
+        "requestHandlerMode": "browser"
+      }
+    },
+    {
+      "url": "https://www.lekkerafghaans.nl/account/dataandprivacy",
+      "crawl": {
+        "loadedUrl": "https://www.lekkerafghaans.nl/",
+        "loadedTime": "2026-04-10T23:22:57.024Z",
+        "referrerUrl": "https://www.lekkerafghaans.nl/",
+        "httpStatusCode": 200,
+        "depth": 1,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "metadata": {
+        "title": "Afgaanse eten - Online eten bestellen? | www.lekkerafghaans.nl",
+        "description": "Afgaanse eten",
+        "author": null,
+        "keywords": null,
+        "languageCode": "nl",
+        "jsonLd": null,
+        "headers": {
+          "age": "2",
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Fri, 10 Apr 2026 23:22:53 GMT",
+          "etag": "W/\"i2gbv2jna9wxv-df\"",
+          "netlify-vary": "cookie=__next_preview_data:presence|__prerender_bypass:presence, query",
+          "server": "Netlify",
+          "strict-transport-security": "max-age=31536000",
+          "vary": "Accept-Encoding",
+          "x-middleware-rewrite": "/nl/_sites/www.lekkerafghaans.nl/404",
+          "x-nf-render-mode": "ssr",
+          "x-nf-request-id": "01KNWV96BDZTMSWCSAETWTPNK7",
+          "x-powered-by": "Next.js",
+          "x-firefox-spdy": "h2"
+        }
+      },
+      "screenshotUrl": null,
+      "text": "Afgaanse eten - Online eten bestellen?\nSpaar punten\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\nDeze actie is nog NaN uur en NaN minuten geldig\nBekijk alle kortingen\nSlide 1 of 1\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN*\nRECENSIES\nGemiddelde beoordeling:\nop basis van 10 beoordelingen\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !! \nDe overburen uit Best - 30 augustus 2025\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende \nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\nLeenderweg 283 A\n5643AJ Eindhoven\n+31613271165\nSchrijf je in voor onze nieuwsbrief\nOndersteunde betaalmethode",
+      "markdown": "# Afgaanse eten - Online eten bestellen?\n\nSpaar punten\n\nMaak een account aan en spaar punten ter waarde van 5% van je bestellingswaarde. Deze punten kan je inleveren in de winkelwagen. Voor elke 100 punten die je inleverd krijg je 1 euro korting op je bestelling.\n\nDeze actie is nog NaN uur en NaN minuten geldig\n\nBekijk alle kortingen\n\nSlide 1 of 1\n\n![Slider](https://res.cloudinary.com/appsmen-benelux-b-v/image/upload/w_1280,h_800,b_rgb:d4d7d400,c_fill,f_jpg/order-website/franchise/slider/1634/3d6b1746.jpg)\n\nVUL JE POSTCODE IN OM TE BEGINNEN MET BESTELLEN\\*\n\nRECENSIES\n\nGemiddelde beoordeling:\n\nop basis van 10 beoordelingen\n\nHeeerlijk gegeten , zeker voor herhaling vatbaar en aan te raden !!\n\nDe overburen uit Best - 30 augustus 2025\n\nWas helemaal top, lekker eten, menu voor 2 is meer dan voldoende\n\nHet was de 1ste keer dat we afghaans aten en bij dit restaurant bestelden. Het was tiptop in orde\n\nLeenderweg 283 A\n\n5643AJ Eindhoven\n\n+31613271165\n\nSchrijf je in voor onze nieuwsbrief\n\nOndersteunde betaalmethode",
+      "debug": {
+        "requestHandlerMode": "browser"
+      }
+    }
+  ]
